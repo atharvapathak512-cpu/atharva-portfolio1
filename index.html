@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Atharva Pathak</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="cursor"></div>
+
+<!-- ========================= -->
+<!-- HERO SECTION -->
+<!-- ========================= -->
+
+<section class="hero">
+
+<video autoplay muted loop playsinline id="bgVideo">
+
+    <!-- Replace this with your own video -->
+
+    <source src="videos/background.mp4" type="video/mp4">
+
+</video>
+
+<div class="dark-overlay"></div>
+
+<div class="hero-content">
+
+<img src="images/profile.png.png" class="profile-pic">
+
+<h1 id="title">
+
+ATHARVA PATHAK
+
+</h1>
+
+<p>
+
+Anime • Motion Graphics • Creative Editor
+
+</p>
+
+<div class="swipe">
+
+↓
+
+<br>
+
+<span>SWIPE UP</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ABOUT PAGE -->
+<!-- ========================= -->
+
+<section class="about" id="about">
+
+<div class="about-box" data-aos="fade-up">
+
+<img src="images/me.jpg" class="about-pic">
+
+<h2>About Me</h2>
+
+<p>
+
+Hello!
+
+I'm <strong>Atharva Pathak</strong>.
+
+I'm passionate about Anime, Motion Graphics,
+Video Editing and Digital Creativity.
+
+I enjoy creating cinematic edits,
+anime visuals and stunning animations.
+
+This website showcases my creativity
+and projects.
+
+</p>
+
+<div class="socials">
+
+<a href="https://instagram.com/atharva.au" target="_blank">
+
+Instagram
+
+</a>
+
+<a href="https://pinterest.com/atharvapathak512" target="_blank">
+
+Pinterest
+
+</a>
+
+<a href="https://www.linkedin.com/in/atharva-pathak-8a12a6372/">
+
+LinkedIn 
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+
+AOS.init();
+
+gsap.from("#title",{
+y:80,
+opacity:0,
+duration:1.5
+});
+
+gsap.from(".profile-pic",{
+scale:0,
+duration:1.2
+});
+
+gsap.from(".swipe",{
+opacity:0,
+y:40,
+delay:1.5,
+repeat:-1,
+yoyo:true
+});
+
+</script>
+
+</body>
+</html>
